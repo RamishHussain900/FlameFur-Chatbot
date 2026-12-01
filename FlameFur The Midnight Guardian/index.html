@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlameFur — The Midnight Guardian</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<div id="loadingScreen">
+  🔥 Entering the Ember Woods...
+</div>
+
+  <!-- FIREFLIES BACKGROUND -->
+  <div id="fireflies"></div>
+
+  <!-- AUDIO -->
+  <audio id="forestSound" src="assets/audio/ambient.mp3" loop></audio>
+  <audio id="rustleSound" src="assets/audio/rustle.mp3"></audio>
+
+  <!-- HEADER -->
+  <header>
+    <img src="assets/images/mascot.png" class="mascot-face" alt="FlameFur" />
+    <h1>FlameFur — The Midnight Guardian</h1>
+    <p class="subtitle">Protector of the Ember Woods</p>
+  </header>
+
+  <!-- TOP GLASS INTENTS BAR -->
+  <nav class="top-menu">
+    <button class="intent-btn" data-intent="learn">Learn</button>
+    <button class="intent-btn" data-intent="facts">Facts</button>
+    <button class="intent-btn" data-intent="myths">Myths</button>
+    <button class="intent-btn" data-intent="actions">Actions</button>
+    <button class="intent-btn" data-intent="pledge">Pledge</button>
+    <button class="intent-btn" data-intent="adopt">Adopt</button>
+    <button class="intent-btn" data-intent="gallery">Gallery</button>
+    <button class="intent-btn" data-intent="map">Map</button>
+    <button class="intent-btn" data-intent="campaign">Campaign</button>
+    <button class="intent-btn" data-intent="about">About</button>
+  </nav>
+
+  <!-- LEFT PANEL -->
+  <div id="left-panel" class="side-panel left">
+    <h2>Explore</h2>
+    <button class="panel-btn" data-panel="quiz">Quiz</button>
+    <button class="panel-btn" data-panel="minigame">Guess The Creature</button>
+    <button class="panel-btn" data-panel="story">FlameFur Story</button>
+    <button class="panel-btn" data-panel="gallery">Gallery</button>
+    <button class="panel-btn" data-panel="map">Forest Map</button>
+    <button class="panel-btn" data-panel="campaign">Campaign</button>
+    <button class="panel-btn" data-panel="video">Video Guide</button>
+
+  </div>
+
+  <div class="left-tab"></div>
+
+  <!-- RIGHT PANEL (SETTINGS) -->
+  <div id="right-panel" class="side-panel right">
+    <h2>Settings</h2>
+    <button id="toggleSound">Toggle Sound</button>
+    <button id="toggleTheme">Change Theme</button>
+    <button id="toggleMascot">Mascot Animation</button>
+  </div>
+
+  <div class="right-tab"></div>
+
+  <!-- MAIN CHAT AREA -->
+  <main>
+    <section id="chat">
+      <div id="chatbox"></div>
+
+      <div class="input-area">
+        <img src="assets/images/mascot.png" class="chat-mascot" />
+        <input id="userInput" type="text" placeholder="Speak to FlameFur..." />
+        <button id="sendBtn">Send</button>
+  </div>
+</section>
+
+        <!-- VIDEO SECTION -->
+<section id="video" class="hidden feature-section">
+  <h2>FlameFur Video Guide 🎥</h2>
+
+  <div class="video-wrapper">
+    <video id="localVideo" width="100%" controls>
+      <source src="assets/video/redpanda.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="video-controls">
+    <button id="playLocal">Play Video</button>
+    <button id="pauseLocal">Pause Video</button>
+  </div>
+</section>
+
+
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz" class="hidden feature-section">
+      <h2>Red Panda Knowledge Quiz 🐾</h2>
+      <p id="quizQuestion"></p>
+      <div id="quizOptions"></div>
+      <p id="quizResult"></p>
+      <button id="nextQuestion">Next Question</button>
+    </section>
+
+    <!-- MINI-GAME SECTION -->
+    <section id="minigame" class="hidden feature-section">
+      <h2>Guess The Creature 🔥</h2>
+      <p id="riddleText"></p>
+      <input id="riddleInput" type="text" placeholder="Your guess..." />
+      <button id="submitRiddle">Submit</button>
+      <p id="riddleResult"></p>
+      <button id="nextRiddle">Next Riddle</button>
+    </section>
+
+   <!-- STORY SECTION -->
+<section id="story" class="hidden feature-section">
+  <h2>FlameFur's Adventures</h2>
+
+  <!-- Chapter Number -->
+  <h3 id="chapterNumber">Chapter 1 / 5</h3>
+
+  <!-- Progress Bar -->
+  <div class="story-progress-container">
+    <div id="storyProgress" class="story-progress"></div>
+  </div>
+
+  <!-- Story Text -->
+  <p id="storyText"></p>
+
+  <!-- Button -->
+  <button id="nextStory">Next Chapter</button>
+</section>
+
+
+    <!-- GALLERY -->
+    <section id="gallery" class="hidden feature-section">
+      <h2>Red Panda Gallery</h2>
+      <div class="gallery-grid">
+        <img src="assets/images/gallery1.png" />
+        <img src="assets/images/gallery2.png" />
+        <img src="assets/images/gallery3.png" />
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <section id="map" class="hidden feature-section">
+      <h2>Habitat Map</h2>
+      <img src="assets/images/map.png" class="map-img" />
+    </section>
+
+    <!-- CAMPAIGN -->
+    <section id="campaign" class="hidden feature-section">
+      <h2>Save The Red Pandas Campaign</h2>
+      <img src="assets/images/campaign.png" class="campaign-img" />
+      <p id="campaignText">
+        Join the Ember Forest Protection Program. FlameFur needs allies.
+      </p>
+    </section>
+
+
+    <!-- LOADING SCREEN -->
+<div id="loadingScreen">
+  <img src="assets/images/mascot.png" id="loadingMascot" />
+  <p id="loadingText"></p>
+</div>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
